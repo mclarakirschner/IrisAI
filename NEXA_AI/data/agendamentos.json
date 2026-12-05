@@ -1,0 +1,31 @@
+[
+  {
+    "id": "AG0001",
+    "cliente": "Maria Clara",
+    "telefone": "15981768741",
+    "servico_id": "manicure",
+    "servico": "Manicure",
+    "profissional": "Camila",
+    "data": "10/12/2026",
+    "hora": "10:30",
+    "duracao_min": 60,
+    "preco": 50.0,
+    "status": "agendado",
+    "criado_em": "2026-12-04T20:29:46-03:00"
+  },
+  {
+    "id": "AG0002",
+    "cliente": "Maria Clara",
+    "telefone": "15987654356",
+    "servico_id": "manicure",
+    "servico": "Manicure",
+    "profissional": "Camila",
+    "data": "08/12/2026",
+    "hora": "14:00",
+    "duracao_min": 60,
+    "preco": 50.0,
+    "status": "cancelado",
+    "criado_em": "2026-12-04T21:05:19-03:00",
+    "cancelado_em": "2026-12-04T21:06:33-03:00"
+  }
+]
